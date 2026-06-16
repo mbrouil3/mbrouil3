@@ -2,7 +2,7 @@
 # 
 I am Mike, a Db2 DBA & Linux/Unix/AIX systems analyst & avid homelabber.  </br>  </br>
 This github currently contains my personal scripts that have graduated out of "homelab-only" status. </br> </br>
-Currently learning Python. </br> </br>
+</br>
 Cheers!
 # 
 
