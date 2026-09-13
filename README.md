@@ -4,6 +4,9 @@ I am Mike, a Db2 DBA & Linux/Unix/AIX systems analyst & avid homelabber.  </br> 
 This github currently contains my personal scripts that have graduated out of "homelab-only" status. </br> </br>
 The goal is to share my Linux knowledge and db2 knowledge for others (and also keep myself sane! 😄 ) </br>
 </br>
+<strong> Effective September 2026, be aware that this GitHub page will not be actively maintained.
+</br> My repos & projects will go to my <a href="https://codeberg.org/mbrouil3">CodeBerg.org page.</href>. </strong> </br>
+</br>
 Cheers!
 # 
 
